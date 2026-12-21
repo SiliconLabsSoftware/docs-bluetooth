@@ -451,6 +451,33 @@ Since the tag `8C:F6:81:B8:83:18` was unassociated from the network instead of f
 
 ![Since the tag 8C:F6:81:B8:83:18 was unassociated from the network instead of factory reset, all the images stored to it were preserved, and therefore the tag can display the images after associating to a network.](resources/sld679-image40.png)
 
+### ESL resynchronization using extended advertisements
+
+By default, when an ESL Tag loses synchronization with the PAwR train, it enters the Unsynchronized state and starts advertising. The Access Point must then connect to the tag and use PAST to restore synchronization.
+
+When this feature is enabled on the ESL Tag and supported by the Access Point (AP), the tag can scan for an extended advertisement that carries parameters for its PAwR train before it starts advertising after an unexpected loss of synchronization. This can reduce advertising traffic, particularly when many ESLs lose synchronization at the same time. The configuration is optional and disabled by default.
+
+### Configure the ESL Tag
+
+In Simplicity Studio, go to **SOFTWARE COMPONENTS > Bluetooth > Application > GATT Profiles > ESL Tag core**. Enable **Custom intermediate state for temporary loss of sync** using its switch. Enabling the feature makes the following settings available:
+
+- **Scanning timeout [seconds]** sets how long the ESL Tag scans after losing synchronization before entering the Unsynchronized state. It balances the energy used for scanning against how quickly the tag falls back to advertising if scanning does not succeed.
+- **Successive scanning limit** sets the maximum number of consecutive scan-based resynchronizations. After the limit is reached, the ESL Tag advertises after its next loss of synchronization. This helps keep the absolute timer counter bias under control.
+- **Scan sweep coefficient** helps determine the scan interval used to find the lost train while ignoring most other trains. A larger value means more frequent scanning, higher energy use, and a greater chance of finding the train sooner.
+- **Scanning window [ms]** sets the scan window within the scan interval. If the window exceeds the interval derived from the last PAwR train and the sweep coefficient, it is set equal to that interval.
+
+If the ESL Tag does not find the PAwR train during the configured timeout, it enters the Unsynchronized state and uses standard advertising.
+
+The **Custom intermediate state for temporary loss of sync** feature requires the **Synchronization to periodic advertising trains by scanning** software component. Locate it under **Bluetooth > Bluetooth LE Controller (Link Layer) > Features with Commands and Events**, and add it to the project when you enable the feature.
+
+### Configure the ESL Access Point
+
+Add the `--advertise` or `-a` option to the Access Point’s `sync` command to enable extended advertising of PAwR train parameters. The Access Point starts advertising these parameters only after a PAST procedure has been successfully initiated with a connected device. This delay ensures that if the PAwR train is intentionally restarted, the ESL Tags enter the Unsynchronized state and advertise according to the ESL specification, rather than silently resynchronizing to another sync signal.
+
+For more information, see the Access Point `sync` command help (`help sync`) or the `readme.md` file in `bt_host_esl_ap/esl_ap/readme/`.
+
+For detailed information about the `ESL Tag core` component, see the `readme.md` file in the root directory of the generated ESL Tag project.
+
 ## ESL image throughput stress test
 
 The `image_throughput` command starts or stops an ESL image transfer stress test across synchronized ESL Tags. During the test, the Access Point repeatedly transfers images to eligible synchronized Tags to validate throughput, stability, and PAwR-based image distribution performance under load.

@@ -14,6 +14,6 @@ The Developer's Guide content is organized in the following groups:
 - [**Security**](/bluetooth/{build-docspace-version}/bluetooth-security-overview): Describes Silicon Labs security resources and how to manage bluetooth security.
 - [**Operating Systems**](/bluetooth/{build-docspace-version}/bluetooth-operating-systems-overview): Discusses using Bluetooth LE with different operating systems.
 - [**Coexistence**](/bluetooth/{build-docspace-version}/bluetooth-coexistence-overview): Contains background on coexistence issues and strategies for improving performance in the presence of other protocol traffic.
-- [**Location Services**](https://docs.silabs.com/rtl-lib/latest/): Links to a set of pages describing the Bluetooth Location Services functionality and its API reference.
+- [**Location Services**](/bluetooth/{build-docspace-version}/rtl-lib-start/): Links to a set of pages describing the Bluetooth Location Services functionality and its API reference.
 - [**Bluetooth LE Electronic Shelf Label**](/bluetooth/{build-docspace-version}/bluetooth-electronic-shelf-label): Introduces the Bluetooth Electronic Shelf Label (ESL) example that incorporates the essential BLE ESL features, describes how to configure an ESL network, and explains how to extend the example with a second display, additional images, and so on.
 - [**Implementation Tips**](/bluetooth/{build-docspace-version}/bluetooth-implementation-tips): Provides advice in a number of areas to help with implementing a Bluetooth LE application.
