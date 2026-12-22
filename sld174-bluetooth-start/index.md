@@ -9,7 +9,7 @@ and don’t need high throughput streaming data.
 
 ![Bluetooth stack](resources/bluetooth-topologies.png?darkModeUrl=resources/bluetooth-topologies.png)
 
-Silicon Labs has also developed a library specifically for [Location Services](https://docs.silabs.com/rtl-lib/latest/).
+Silicon Labs has also developed a library specifically for [Location Services](/bluetooth/{build-docspace-version}/rtl-lib-start/).
 
 The content on these pages is intended for those who want to experiment with or are already developing a Bluetooth LE application using Silicon Labs technology.
 

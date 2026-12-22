@@ -22,7 +22,9 @@ The Bluetooth specification defines several address types that are defined below
 
 ### LE Privacy
 
-LE Privacy is a feature that was introduced in Bluetooth 4.1. When this feature is enabled, a new resolvable private address is chosen periodically by the stack. LE Privacy can be enabled by calling [sl_bt_gap_set_privacy_mode()](https://docs.silabs.com/bluetooth/latest/bluetooth-stack-api/sl-bt-gap#sl-bt-gap-set-privacy-mode). It is recommended to use this feature on devices where tracking is a concern.
+LE Privacy was introduced in Bluetooth 4.1. When enabled, the Bluetooth stack periodically selects a new resolvable private address (RPA). Enable LE Privacy by calling [sl_bt_gap_set_privacy_mode()](https://docs.silabs.com/bluetooth/latest/bluetooth-stack-api/sl-bt-gap#sl-bt-gap-set-privacy-mode). This feature is recommended for devices where tracking is a concern.
+
+For greater privacy, use [sl_bt_gap_set_privacy_mode_with_rpa_randomization()](https://docs.silabs.com/bluetooth/latest/bluetooth-stack-api/sl-bt-gap#sl-bt-gap-set-privacy-mode-with-rpa-randomization). It provides similar functionality but randomizes the interval between address changes within the configured range, rather than using a fixed interval.
 
 ### Device Privacy
 
