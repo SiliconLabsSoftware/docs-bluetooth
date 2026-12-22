@@ -257,7 +257,7 @@ The Silicon Labs HCI and Controller support the following vendor-specific HCI co
 
 ### HCI_VS_Silabs_Set_Iq_Sampling_Enable – Command
 
-<table class="classic"><colgroup><col width="auto"><col width="auto"><col width="auto"><col width="auto"></colgroup><thead><tr><th><p>Command</p></th><th><p>Command Value (OGF/OCF)</p></th><th><p>Command Parameters</p></th><th><p>Return Parameters</p></th></tr></thead><tbody><tr><td><p>HCI_VS_Silabs_Set_Iq_Sampling_Enable<br>Enable SiliconLabs proprietary IQ sampling.<br>For further information, refer to the following documents:<br>For further information, refer to the following documents:<br><a href="https://docs.silabs.com/rtl-lib/latest/bluetooth-direction-finding-fundamentals/">Bluetooth® Direction Finding Fundamentals</a><br><a href="https://docs.silabs.com/rtl-lib/latest/direction-finding-solution-guide/">Silicon Labs Direction-Finding Solution Quick-Start Guide</a><br><a href="https://docs.silabs.com/rtl-lib/latest/rtl-lib-app-development/">Application Development with Silicon Labs’ RTL Library</a></p></td><td><p>0x3f/0x16</p></td><td><p>sampling_enable<br>slot_durations<br>max_sampled_ctes<br>switching_pattern_len<br>antenna_ids</p></td><td><p>status</p></td></tr></tbody></table>
+<table class="classic"><colgroup><col width="auto"><col width="auto"><col width="auto"><col width="auto"></colgroup><thead><tr><th><p>Command</p></th><th><p>Command Value (OGF/OCF)</p></th><th><p>Command Parameters</p></th><th><p>Return Parameters</p></th></tr></thead><tbody><tr><td><p>HCI_VS_Silabs_Set_Iq_Sampling_Enable<br>Enable SiliconLabs proprietary IQ sampling.<br>For further information, refer to the following documents:<br>For further information, refer to the following documents:<br><a href="/bluetooth/{build-docspace-version}/bluetooth-direction-finding-fundamentals/">Bluetooth® Direction Finding Fundamentals</a><br><a href="/bluetooth/{build-docspace-version}/direction-finding-solution-guide/">Silicon Labs Direction-Finding Solution Quick-Start Guide</a><br><a href="/bluetooth/{build-docspace-version}/rtl-lib-app-development/">Application Development with Silicon Labs’ RTL Library</a></p></td><td><p>0x3f/0x16</p></td><td><p>sampling_enable<br>slot_durations<br>max_sampled_ctes<br>switching_pattern_len<br>antenna_ids</p></td><td><p>status</p></td></tr></tbody></table>
 
 ### HCI_VS_Silabs_Set_Iq_Sampling_Enable – Command Parameters
 
@@ -486,7 +486,7 @@ The Silicon Labs HCI and Controller support the following vendor-specific HCI ev
 
 - [HCI_Event_Le_Silabs_Sk_Request – Event Parameters](#hci-event-le-silabs-sk-request-event-parameters)
 
-- [HCI_Event_VS_SiliconLabs_Connection_Statistics – Event](#hci_event_vs_siliconlabs_connection_statistics-event)
+- [HCI_Event_VS_SiliconLabs_Connection_Statistics – Event](#hci-event-vs-siliconlabs-connection-statistics-event)
 
 - [HCI_Event_VS_SiliconLabs_Connection_Statistics – Event Parameters](#hci-event-vs-siliconlabs-connection-statistics-event-parameters)
 
@@ -507,7 +507,7 @@ Legacy behaviour of using 0x3F as vendor specific event code can be configure by
 
 ### HCI_Event_Le_Silabs_IQ_Report – Event
 
-<table class="classic"><colgroup><col width="auto"><col width="auto"><col width="auto"></colgroup><thead><tr><th><p>Event</p></th><th><p>Event Value</p></th><th><p>Event Parameters</p></th></tr></thead><tbody><tr><td><p>HCI_Event_Le_Silabs_IQ_Report<br>Receive SiliconLabs proprietary IQ sampling reports.<br>For further information, refer to the following documents:<br><a href="https://docs.silabs.com/rtl-lib/latest/bluetooth-direction-finding-fundamentals/">Bluetooth® Direction Finding Fundamentals</a><br><a href="https://docs.silabs.com/rtl-lib/latest/direction-finding-solution-guide/">Silicon Labs Direction-Finding Solution Quick-Start Guide</a><br><a href="https://docs.silabs.com/rtl-lib/latest/rtl-lib-app-development/">Application Development with Silicon Labs’ RTL Library</a></p></td><td><p>0xff</p></td><td><p>subevent_code<br>address_type<br>address<br>rx_phy<br>channel_index<br>rssi<br>rssi_antenna_id<br>cte_type<br>slot_durations<br>packet_status<br>packet_counter<br>sample_count<br>sample</p></td></tr></tbody></table>
+<table class="classic"><colgroup><col width="auto"><col width="auto"><col width="auto"></colgroup><thead><tr><th><p>Event</p></th><th><p>Event Value</p></th><th><p>Event Parameters</p></th></tr></thead><tbody><tr><td><p>HCI_Event_Le_Silabs_IQ_Report<br>Receive SiliconLabs proprietary IQ sampling reports.<br>For further information, refer to the following documents:<br><a href="/bluetooth/{build-docspace-version}/bluetooth-direction-finding-fundamentals/">Bluetooth® Direction Finding Fundamentals</a><br><a href="/bluetooth/{build-docspace-version}/direction-finding-solution-guide/">Silicon Labs Direction-Finding Solution Quick-Start Guide</a><br><a href="/bluetooth/{build-docspace-version}/rtl-lib-app-development/">Application Development with Silicon Labs’ RTL Library</a></p></td><td><p>0xff</p></td><td><p>subevent_code<br>address_type<br>address<br>rx_phy<br>channel_index<br>rssi<br>rssi_antenna_id<br>cte_type<br>slot_durations<br>packet_status<br>packet_counter<br>sample_count<br>sample</p></td></tr></tbody></table>
 
 ### HCI_Event_Le_Silabs_IQ_Report – Event Parameters
 

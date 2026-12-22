@@ -414,18 +414,6 @@
                 {
                   "match": "sld713-gatt-configurator-users-guide-ble-btmesh/index.md",
                   "title": "Introduction"
-                },
-                {
-                  "match": "sld713-gatt-configurator-users-guide-ble-btmesh/01-gatt-configurator-overview.md",
-                  "title": "GATT Configurator Overview"
-                },
-                {
-                  "match": "sld713-gatt-configurator-users-guide-ble-btmesh/02-use-cases.md",
-                  "title": "Use Cases"
-                },
-                {
-                  "match": "sld713-gatt-configurator-users-guide-ble-btmesh/03-dynamic-gatt-configuration.md",
-                  "title": "Dynamic GATT Configuration"
                 }
               ]
             },
@@ -1044,8 +1032,34 @@
           ]
         },
         {
-          "title": "Location Services (link)",
-          "url": "https://docs.silabs.com/rtl-lib/latest/"
+          "title": "Location Services",
+          "menu": [
+            {
+              "title": "Bluetooth Channel Sounding",
+              "menu": [
+                {
+                  "id": "rtl-lib-channel-sounding-fundamentals",
+                  "title": "Fundamentals",
+                  "menu": [
+                    {
+                      "match": "sld456-rtl-lib-channel-sounding-fundamentals/index.md",
+                      "title": "Introduction"
+                    }
+                  ]
+                },
+                {
+                  "id": "rtl-lib-channel-sounding-getting-started",
+                  "title": "Getting Started",
+                  "menu": [
+                    {
+                      "match": "sld455-rtl-lib-channel-sounding-getting-started/index.md",
+                      "title": "Introduction"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "bluetooth-electronic-shelf-label",
